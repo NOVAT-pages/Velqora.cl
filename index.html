@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velqora perfumes | NOVAT</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 20px 25px;
+}
+
+.logo {
+    width: 150px;
+    max-height: 95px;
+    object-fit: contain;
+    margin-bottom: 38px;
+}
+
+.product-container {
+    width: 100%;
+    max-width: 390px;
+    background: #181818;
+    border: 1px solid #303030;
+    border-radius: 18px;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+}
+
+.product-image {
+    width: 100%;
+    height: 390px;
+    object-fit: contain;
+    border-radius: 12px;
+    background: #202020;
+    padding: 10px;
+}
+
+.product-title {
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #bdbdbd;
+    margin-top: 24px;
+}
+
+.price {
+    font-size: 29px;
+    font-weight: 600;
+    margin-top: 12px;
+    color: #ffffff;
+}
+
+.price-description {
+    font-size: 12px;
+    color: #858585;
+    margin-top: 7px;
+    letter-spacing: 1px;
+}
+
+/* DESCRIPCIÓN DEL PRODUCTO */
+.description {
+    color: #b0b0b0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 23px;
+    padding: 17px 12px;
+    background: #202020;
+    border: 1px solid #303030;
+    border-radius: 12px;
+}
+
+.description strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.highlight {
+    display: block;
+    color: #ffffff;
+    font-size: 13px;
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* PIE DE PÁGINA */
+.footer {
+    margin-top: auto;
+    padding-top: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #929292;
+    font-size: 16px;
+}
+
+.footer img {
+    width: 95px;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 420px) {
+    .product-image {
+        height: 320px;
+    }
+
+    .product-container {
+        padding: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+    <!-- LOGO PRINCIPAL -->
+    <img
+        src="IMG_20261201_223223.jpg"
+        alt="Logo"
+        class="logo"
+    >
+
+    <!-- PRODUCTO -->
+    <main class="product-container">
+
+        <img
+            src="minimal_poster_moderno.png"
+            alt="Odyssey Limón"
+            class="product-image"
+        >
+
+        <h1 class="product-title">
+            ODYSSEY · DECANT
+        </h1>
+
+        <p class="price">
+            $2.990
+        </p>
+
+        <p class="price-description">
+            PRECIO POR UNIDAD
+        </p>
+
+        <!-- DESCRIPCIÓN -->
+        <div class="description">
+
+            La esencia de <strong>Odyssey</strong>, 
+            en un formato más práctico.
+
+            Disfruta de su fresco aroma cítrico con
+            notas de limón, con la misma fragancia
+            del <strong>perfume original</strong>, pero en una
+            presentación de menor cantidad y a un
+            precio más accesible.
+
+            <span class="highlight">
+                MISMA FRAGANCIA. MENOR PRECIO.
+            </span>
+
+        </div>
+
+    </main>
+
+    <!-- MARCA -->
+    <footer class="footer">
+        <span>Hecho por</span>
+
+        <img
+            src="373_sin título_20261201223808.png"
+            alt="NOVAT"
+        >
+    </footer>
+
+</body>
+</html>
